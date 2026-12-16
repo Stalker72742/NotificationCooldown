@@ -1,7 +1,5 @@
 # NotificationCooldown
 
-**English** · [Русский](README.ru.md)
-
 A [BetterDiscord](https://betterdiscord.app) plugin that stops one chatty person or channel from flooding you with notifications.
 
 You know the type:
