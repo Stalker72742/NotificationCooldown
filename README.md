@@ -24,7 +24,7 @@ With the default settings:
 4. Once it has been quiet for 3 minutes, notifications come back.
 
 ```mermaid
-flowchart LR
+flowchart TB
     A[Notifications on] -- "3 messages in 15 s" --> B[Muted]
     B -- "new message: timer restarts" --> B
     B -- "3 minutes of silence" --> A
